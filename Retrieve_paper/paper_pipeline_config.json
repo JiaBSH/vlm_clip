@@ -1,0 +1,105 @@
+{
+  "topic": "optical identification of two-dimensional material flakes",
+  "queries": [
+    "optical identification of 2D materials",
+    "two-dimensional material flake optical microscopy",
+    "2D material flake thickness optical microscopy",
+    "graphene optical microscopy flake identification",
+    "MoS2 optical contrast microscopy",
+    "layer number identification 2D materials optical image"
+  ],
+  "exclude_terms": [
+    "astronomy",
+    "satellite",
+    "fluorescence microscopy",
+    "cell imaging",
+    "histopathology",
+    "pathology",
+    "neuron",
+    "organoid",
+    "biomedical",
+    "biology",
+    "medical",
+    "tissue",
+    "protein",
+    "embryo",
+    "live cell",
+    "confocal",
+    "parasite",
+    "brightfield cell",
+    "bioimaging",
+    "dendritic",
+    "computer vision",
+    "three-dimensional computer vision",
+    "photocatalytic",
+    "visible light irradiation",
+    "valley Hall effect",
+    "transistor",
+    "optoelectronic devices",
+    "growth of",
+    "synthesis route",
+    "liquid-phase exfoliation"
+  ],
+  "required_keyword_groups": [
+    [
+      "2D material",
+      "2D materials",
+      "two-dimensional material",
+      "two-dimensional materials",
+      "graphene",
+      "MoS2",
+      "WS2",
+      "WSe2",
+      "MoSe2",
+      "transition metal dichalcogenide",
+      "TMD"
+    ],
+    [
+      "optical microscopy",
+      "optical microscope",
+      "optical image",
+      "optical contrast",
+      "optical identification",
+      "thickness identification",
+      "layer number identification"
+    ]
+  ],
+  "penalty_terms": [
+    "microplastic",
+    "photothermal infrared",
+    "computer vision",
+    "photocatalytic",
+    "supercapacitor",
+    "tribology",
+    "quantum emitter",
+    "bandgap",
+    "exciton",
+    "synthesis",
+    "processing",
+    "electrochemical",
+    "device application",
+    "applications"
+  ],
+  "minimum_relevance_score": 10,
+  "sources": {
+    "openalex": {
+      "enabled": true,
+      "per_query_limit": 10000
+    },
+    "unpaywall": {
+      "enabled": true,
+      "per_query_limit": 0
+    },
+    "arxiv": {
+      "enabled": true,
+      "per_query_limit":10000
+    }
+  },
+  "unpaywall_email": "baoshuojia@gmail.com",
+  "output_dir": "output/papers",
+  "download_pdfs": true,
+  "request_timeout": 50,
+  "request_pause_seconds": 1.0,
+  "unpaywall_workers": 8,
+  "download_workers": 8
+}
